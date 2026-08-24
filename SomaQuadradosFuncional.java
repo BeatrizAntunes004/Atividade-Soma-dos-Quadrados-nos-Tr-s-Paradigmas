@@ -14,9 +14,3 @@ public class SomaQuadradosFuncional {
         System.out.println("Soma dos quadrados: " + resultado);
     }
 }
-
-
-   O uso de reduce deixa ainda mais explícito o conceito de "combinar
-   elemento a elemento com uma operação binária, partindo de um valor
-   inicial", que é a essência do fold/reduce em programação funcional.
-*/
